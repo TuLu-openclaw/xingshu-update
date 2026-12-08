@@ -1,5 +1,17 @@
 [
   {
+    "tag_name": "v1.1.1",
+    "name": "星枢修改器 v1.1.1",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "xingshu-modifier-windows-x64.zip",
+        "browser_download_url": "https://github.com/TuLu-openclaw/xingshu-update/releases/download/v1.1.1/xingshu-modifier-windows-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "v1.1.0",
     "name": "星枢修改器 v1.1.0",
     "draft": false,
@@ -20,18 +32,6 @@
       {
         "name": "xingshu-modifier-windows-x64.zip",
         "browser_download_url": "https://github.com/TuLu-openclaw/xingshu-update/releases/download/v1.0.9/xingshu-modifier-windows-x64.zip"
-      }
-    ]
-  },
-  {
-    "tag_name": "v1.0.8",
-    "name": "星枢修改器 v1.0.8",
-    "draft": false,
-    "prerelease": false,
-    "assets": [
-      {
-        "name": "xingshu-modifier-windows-x64.zip",
-        "browser_download_url": "https://github.com/TuLu-openclaw/xingshu-update/releases/download/v1.0.8/xingshu-modifier-windows-x64.zip"
       }
     ]
   }
